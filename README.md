@@ -1,6 +1,4 @@
 [Лаб DNS.md](https://github.com/user-attachments/files/36256197/DNS.md)
-# Lab-DNS-Iovchev-F2
-
 
 # Лабораторна робота. DNS
 
